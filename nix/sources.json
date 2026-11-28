@@ -1,6 +1,6 @@
 {
-  "version": "26.9",
-  "wivrnHash": "sha256-/kXgbku/4EeYY5YTwtY71csgxOP8bRACLqOvKXolg5g=",
-  "monadoRev": "f037264d23e2472a444a157370647fcd601ed81b",
-  "monadoHash": "sha256-exHbecudAy57szL7kut7/fBYCoekEs3riZzhMtFWS/c="
+  "version": "26.11",
+  "wivrnHash": "sha256-eJZPjkQE+8+4pgpxsih61uTZ0IhVb+BGtPw8deR2C/I=",
+  "monadoRev": "8b259763fdd23c46592fd4cdd30b4eea997d4b70",
+  "monadoHash": "sha256-yGkuD2jAG/ACSGkH1Cz8o23wHLtEqtNCUe2kS5OyC68="
 }
